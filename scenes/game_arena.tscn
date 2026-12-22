@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://myanmar_legends_arena"]
+
+[ext_resource type="Script" path="res://scripts/world/match_controller.gd" id="1_match"]
+
+[node name="GameArena" type="Node2D"]
+script = ExtResource("1_match")
